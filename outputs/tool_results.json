@@ -1,0 +1,86 @@
+{
+  "agent_run_id": "react-run-20240320-001",
+  "patient_id": "MRN-2024-00847",
+  "tools_used": ["icd10_lookup", "check_drug_interactions", "validate_fhir_resource"],
+  "total_tool_calls": 17,
+  "tool_results": {
+    "icd10_lookups": [
+      {
+        "input": "Congestive heart failure",
+        "found": true,
+        "code": "I50.9",
+        "description": "Heart failure, unspecified"
+      },
+      {
+        "input": "Type 2 diabetes mellitus",
+        "found": true,
+        "code": "E11.9",
+        "description": "Type 2 diabetes mellitus without complications"
+      },
+      {
+        "input": "Chronic kidney disease",
+        "found": true,
+        "code": "N18.3",
+        "description": "Chronic kidney disease, stage 3 (moderate)"
+      },
+      {
+        "input": "Atrial fibrillation",
+        "found": false,
+        "suggestions": ["I48.91: Atrial fibrillation, unspecified"]
+      },
+      {
+        "input": "Hypertension",
+        "found": true,
+        "code": "I10",
+        "description": "Essential (primary) hypertension"
+      },
+      {
+        "input": "Hyperlipidemia",
+        "found": true,
+        "code": "E78.5",
+        "description": "Hyperlipidemia, unspecified"
+      }
+    ],
+    "drug_interactions": {
+      "medications_checked": ["metformin", "lisinopril", "carvedilol", "furosemide", "warfarin", "atorvastatin", "aspirin", "potassium chloride"],
+      "interactions_found": 2,
+      "interactions": [
+        {
+          "drug_a": "warfarin",
+          "drug_b": "aspirin",
+          "severity": "major",
+          "description": "Concurrent use significantly increases bleeding risk",
+          "clinical_action": "Monitor INR closely, assess bleeding risk"
+        },
+        {
+          "drug_a": "lisinopril",
+          "drug_b": "potassium chloride",
+          "severity": "major",
+          "description": "ACE inhibitors increase potassium retention. Combined with potassium supplements, risk of hyperkalemia",
+          "clinical_action": "Monitor serum potassium levels"
+        }
+      ]
+    },
+    "fhir_validations": {
+      "total_resources": 15,
+      "valid_resources": 15,
+      "resources_validated": [
+        {"type": "Patient", "valid": true, "errors": 0, "warnings": 0},
+        {"type": "Condition", "count": 6, "all_valid": true},
+        {"type": "MedicationStatement", "count": 8, "all_valid": true}
+      ]
+    }
+  },
+  "clinical_alerts": [
+    {
+      "type": "drug_interaction",
+      "severity": "major",
+      "message": "warfarin + aspirin: Monitor INR closely, assess bleeding risk"
+    },
+    {
+      "type": "drug_interaction",
+      "severity": "major",
+      "message": "lisinopril + potassium chloride: Monitor serum potassium levels"
+    }
+  ]
+}

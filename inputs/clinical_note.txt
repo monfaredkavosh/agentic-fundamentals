@@ -1,0 +1,41 @@
+PATIENT: Maria Santos, 67F
+DATE: 2024-03-15
+PROVIDER: Dr. Helen Park, Internal Medicine
+
+CHIEF COMPLAINT: Follow-up for diabetes management and new onset knee pain.
+
+HISTORY OF PRESENT ILLNESS:
+Patient is a 67-year-old female with a 12-year history of type 2 diabetes mellitus,
+hypertension, and hyperlipidemia presenting for routine follow-up. She reports her
+blood sugars have been running 140-180 fasting over the past month despite compliance
+with metformin. She also reports new right knee pain for the past 3 weeks, worse
+with weight-bearing, no trauma history. She denies fever, redness, or swelling.
+
+Patient was previously on glipizide which was discontinued 6 months ago due to
+recurrent hypoglycemic episodes.
+
+CURRENT MEDICATIONS:
+1. Metformin 1000mg PO BID
+2. Lisinopril 20mg PO daily
+3. Atorvastatin 40mg PO at bedtime
+4. Aspirin 81mg PO daily
+5. Acetaminophen 500mg PO PRN for knee pain (patient self-medicating)
+
+ALLERGIES:
+- Penicillin: rash and hives (moderate severity)
+- Sulfa drugs: anaphylaxis (severe -- carries EpiPen)
+- Shellfish: mild GI upset
+
+ASSESSMENT:
+1. Type 2 diabetes mellitus, suboptimally controlled -- A1C pending
+2. Essential hypertension, controlled on current regimen
+3. Hyperlipidemia, stable on statin
+4. Right knee osteoarthritis, new diagnosis
+5. History of hypoglycemia on sulfonylureas
+
+PLAN:
+- Continue metformin, consider adding empagliflozin if A1C > 8%
+- Continue lisinopril, recheck BMP in 2 weeks
+- Continue atorvastatin, recheck lipid panel
+- X-ray right knee, refer to orthopedics if needed
+- Discussed NSAID avoidance given CKD risk

@@ -1,0 +1,150 @@
+{
+  "source": "inputs/clinical_note.txt",
+  "extraction_method": "openai_function_calling",
+  "model": "gpt-4",
+  "temperature": 0,
+  "entities": {
+    "medications": {
+      "count": 6,
+      "active_count": 5,
+      "items": [
+        {
+          "name": "metformin",
+          "dosage": "1000mg",
+          "frequency": "twice daily",
+          "route": "oral",
+          "reason": "type 2 diabetes mellitus",
+          "status": "active",
+          "fhir_resource_type": "MedicationStatement"
+        },
+        {
+          "name": "lisinopril",
+          "dosage": "20mg",
+          "frequency": "once daily",
+          "route": "oral",
+          "reason": "essential hypertension",
+          "status": "active",
+          "fhir_resource_type": "MedicationStatement"
+        },
+        {
+          "name": "atorvastatin",
+          "dosage": "40mg",
+          "frequency": "once daily at bedtime",
+          "route": "oral",
+          "reason": "hyperlipidemia",
+          "status": "active",
+          "fhir_resource_type": "MedicationStatement"
+        },
+        {
+          "name": "aspirin",
+          "dosage": "81mg",
+          "frequency": "once daily",
+          "route": "oral",
+          "reason": "cardiovascular prophylaxis",
+          "status": "active",
+          "fhir_resource_type": "MedicationStatement"
+        },
+        {
+          "name": "acetaminophen",
+          "dosage": "500mg",
+          "frequency": "as needed",
+          "route": "oral",
+          "reason": "right knee pain",
+          "status": "PRN",
+          "fhir_resource_type": "MedicationStatement"
+        },
+        {
+          "name": "glipizide",
+          "dosage": null,
+          "frequency": null,
+          "route": "oral",
+          "reason": "type 2 diabetes mellitus",
+          "status": "discontinued",
+          "note": "Historical medication -- discontinued due to recurrent hypoglycemia",
+          "fhir_resource_type": "MedicationStatement"
+        }
+      ]
+    },
+    "diagnoses": {
+      "count": 5,
+      "codes_validated": 5,
+      "items": [
+        {
+          "condition": "Type 2 diabetes mellitus",
+          "icd10_code": "E11.65",
+          "icd10_valid": true,
+          "status": "active",
+          "onset": "12 years ago",
+          "fhir_resource_type": "Condition"
+        },
+        {
+          "condition": "Essential hypertension",
+          "icd10_code": "I10",
+          "icd10_valid": true,
+          "status": "active",
+          "fhir_resource_type": "Condition"
+        },
+        {
+          "condition": "Hyperlipidemia",
+          "icd10_code": "E78.5",
+          "icd10_valid": true,
+          "status": "active",
+          "fhir_resource_type": "Condition"
+        },
+        {
+          "condition": "Right knee osteoarthritis",
+          "icd10_code": "M17.11",
+          "icd10_valid": true,
+          "status": "active",
+          "onset": "3 weeks ago",
+          "fhir_resource_type": "Condition"
+        },
+        {
+          "condition": "History of hypoglycemia on sulfonylureas",
+          "icd10_code": "T38.3X5A",
+          "icd10_valid": true,
+          "status": "resolved",
+          "onset": "6 months ago",
+          "fhir_resource_type": "Condition"
+        }
+      ]
+    },
+    "allergies": {
+      "count": 3,
+      "high_risk_count": 1,
+      "high_risk_allergens": ["Sulfa drugs"],
+      "items": [
+        {
+          "allergen": "Penicillin",
+          "reaction": "rash and hives",
+          "severity": "moderate",
+          "criticality": "low",
+          "category": "medication",
+          "fhir_resource_type": "AllergyIntolerance"
+        },
+        {
+          "allergen": "Sulfa drugs",
+          "reaction": "anaphylaxis",
+          "severity": "life-threatening",
+          "criticality": "high",
+          "category": "medication",
+          "fhir_resource_type": "AllergyIntolerance"
+        },
+        {
+          "allergen": "Shellfish",
+          "reaction": "gastrointestinal upset",
+          "severity": "mild",
+          "criticality": "low",
+          "category": "food",
+          "fhir_resource_type": "AllergyIntolerance"
+        }
+      ]
+    },
+    "risk_factors": [
+      "Suboptimal diabetes control (fasting 140-180)",
+      "History of hypoglycemia on sulfonylureas",
+      "CKD risk noted (NSAID avoidance discussed)",
+      "Self-medicating with acetaminophen"
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "intake_form": {
+    "date": "2024-03-20",
+    "location": "City General Hospital, Internal Medicine Clinic",
+    "demographics": {
+      "name": "Robert Chen",
+      "date_of_birth": "1958-09-12",
+      "sex": "Male",
+      "mrn": "MRN-2024-00847"
+    },
+    "chief_complaint": "Worsening shortness of breath and bilateral lower extremity edema x 2 weeks",
+    "history_of_present_illness": "65-year-old male with known history of congestive heart failure (EF 35%), type 2 diabetes, chronic kidney disease stage 3, and atrial fibrillation presents with progressive dyspnea on exertion and bilateral ankle swelling over the past 2 weeks. Reports sleeping on 3 pillows (up from 1) and occasional paroxysmal nocturnal dyspnea. Compliant with medications but admits to increased dietary sodium intake over the holidays. Denies chest pain, syncope, or palpitations.",
+    "past_medical_history": [
+      {"condition": "Congestive heart failure", "detail": "HFrEF, EF 35%", "onset": "2020"},
+      {"condition": "Type 2 diabetes mellitus", "onset": "2010"},
+      {"condition": "Chronic kidney disease, stage 3", "detail": "GFR 45"},
+      {"condition": "Atrial fibrillation", "detail": "persistent, on anticoagulation"},
+      {"condition": "Hypertension"},
+      {"condition": "Hyperlipidemia"}
+    ],
+    "current_medications": [
+      {"name": "Metformin", "dosage": "500mg", "route": "PO", "frequency": "BID"},
+      {"name": "Lisinopril", "dosage": "10mg", "route": "PO", "frequency": "daily"},
+      {"name": "Carvedilol", "dosage": "12.5mg", "route": "PO", "frequency": "BID"},
+      {"name": "Furosemide", "dosage": "40mg", "route": "PO", "frequency": "daily"},
+      {"name": "Warfarin", "dosage": "5mg", "route": "PO", "frequency": "daily"},
+      {"name": "Atorvastatin", "dosage": "40mg", "route": "PO", "frequency": "at bedtime"},
+      {"name": "Aspirin", "dosage": "81mg", "route": "PO", "frequency": "daily"},
+      {"name": "Potassium chloride", "dosage": "20mEq", "route": "PO", "frequency": "daily"}
+    ],
+    "allergies": [
+      {"allergen": "Penicillin", "reaction": "rash", "severity": "moderate"},
+      {"allergen": "ACE inhibitors (except lisinopril)", "reaction": "angioedema with enalapril", "severity": "severe", "year": 2018}
+    ],
+    "vital_signs": {
+      "blood_pressure": "148/92",
+      "heart_rate": "88 irregular",
+      "respiratory_rate": 22,
+      "spo2": "93% on RA",
+      "temperature": "98.4F",
+      "weight_kg": 98,
+      "weight_change": "+4kg from last visit"
+    },
+    "physical_exam": {
+      "general": "Alert, mildly dyspneic at rest",
+      "cardiac": "Irregular rhythm, S3 gallop, no murmur",
+      "lungs": "Bibasilar crackles",
+      "extremities": "2+ pitting edema bilateral ankles",
+      "jvp": "Elevated to 12cm"
+    },
+    "assessment": "Acute on chronic systolic heart failure exacerbation, likely secondary to dietary indiscretion. Fluid overloaded with evidence of pulmonary congestion and peripheral edema."
+  }
+}
